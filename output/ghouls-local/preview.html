@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SpriteForge Preview</title>
+  <style>
+    :root { color-scheme: dark; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { margin: 0; background: #16181d; color: #f4f1e8; }
+    header { position: sticky; top: 0; z-index: 2; display: flex; gap: 18px; align-items: center; padding: 12px 18px; background: #20242b; border-bottom: 1px solid #3b414a; }
+    h1 { font-size: 18px; margin: 0; font-weight: 700; }
+    main { padding: 18px; }
+    .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .controls button, select { background: #313743; color: #fff; border: 1px solid #596170; border-radius: 6px; padding: 8px 10px; }
+    input[type="range"] { width: 180px; }
+    section { margin: 0 0 28px; }
+    h2 { font-size: 16px; font-weight: 700; margin: 0 0 10px; color: #ffe08a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(172px, 1fr)); gap: 12px; }
+    .card { border: 1px solid #3a404a; border-radius: 8px; background: #20242b; padding: 10px; }
+    .card.review { border-color: #d7af37; }
+    canvas { width: 100%; height: 132px; image-rendering: pixelated; background: #101216; border-radius: 6px; }
+    .meta { display: flex; justify-content: space-between; gap: 8px; margin-top: 8px; font-size: 12px; color: #c8d0dc; }
+    .name { color: #fff; font-weight: 700; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SpriteForge Preview</h1>
+    <div class="controls">
+      <label>Speed <input id="speed" type="range" min="0.25" max="2" value="1" step="0.05"></label>
+      <button id="step">Step</button>
+      <button id="pause">Pause</button>
+      <select id="entityFilter"><option value="">All entities</option></select>
+    </div>
+  </header>
+  <main id="app"></main>
+  <script>
+    const DATA = {"source": "Ghouls 'n Ghosts-Arthur & Princess.png", "entities": [{"id": "entity_01", "type": "character", "description": "Auto-clustered character", "frameCount": 29, "atlas": "entity_01/atlas.json", "image": "entity_01/packed.png", "animations": {"idle": {"frames": ["f00_00", "f00_01", "f00_02", "f00_03", "f00_04"], "fps": 7, "loop": true, "confidence": 0.62, "source_row": 0}, "punch": {"frames": ["f01_00", "f01_01", "f01_02", "f01_03", "f01_04", "f01_05", "f01_06", "f01_07", "f01_08"], "fps": 12, "loop": false, "confidence": 0.5, "source_row": 1}, "knockdown": {"frames": ["f02_00", "f02_01", "f02_02", "f02_03", "f02_04"], "fps": 8, "loop": false, "confidence": 0.68, "source_row": 2}, "knockdown_2": {"frames": ["f12_00", "f12_01", "f12_02", "f12_03", "f12_04", "f12_05"], "fps": 8, "loop": false, "confidence": 0.68, "source_row": 12}, "getup": {"frames": ["f13_00", "f13_01", "f13_02"], "fps": 9, "loop": false, "confidence": 0.5, "source_row": 13}, "idle_2": {"frames": ["f15_03"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 15}}, "frameSize": {"w": 122, "h": 68}}, {"id": "entity_02", "type": "character", "description": "Auto-clustered character", "frameCount": 23, "atlas": "entity_02/atlas.json", "image": "entity_02/packed.png", "animations": {"idle": {"frames": ["f02_05", "f02_06"], "fps": 7, "loop": true, "confidence": 0.62, "source_row": 2}, "punch": {"frames": ["f03_00", "f03_01", "f03_02"], "fps": 12, "loop": false, "confidence": 0.5, "source_row": 3}, "kick": {"frames": ["f04_00", "f04_01", "f04_02", "f04_03", "f04_04", "f04_05"], "fps": 12, "loop": false, "confidence": 0.5, "source_row": 4}, "idle_2": {"frames": ["f05_00"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 5}, "walk": {"frames": ["f06_00", "f06_01", "f06_02", "f06_03", "f06_04", "f06_05"], "fps": 10, "loop": true, "confidence": 0.58, "source_row": 6}, "victory": {"frames": ["f15_00", "f15_01", "f15_02"], "fps": 9, "loop": true, "confidence": 0.5, "source_row": 15}, "idle_3": {"frames": ["f16_00"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 16}, "idle_4": {"frames": ["f19_01"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 19}}, "frameSize": {"w": 167, "h": 208}}, {"id": "entity_03", "type": "character", "description": "Auto-clustered character", "frameCount": 11, "atlas": "entity_03/atlas.json", "image": "entity_03/packed.png", "animations": {"idle": {"frames": ["f02_07"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 2}, "punch": {"frames": ["f07_00", "f07_01", "f07_02"], "fps": 12, "loop": false, "confidence": 0.5, "source_row": 7}, "kick": {"frames": ["f08_00", "f08_01", "f08_02"], "fps": 12, "loop": false, "confidence": 0.5, "source_row": 8}, "knockdown": {"frames": ["f09_03", "f09_04", "f09_05", "f09_06"], "fps": 8, "loop": false, "confidence": 0.68, "source_row": 9}}, "frameSize": {"w": 142, "h": 114}}, {"id": "entity_04", "type": "character", "description": "Auto-clustered character", "frameCount": 14, "atlas": "entity_04/atlas.json", "image": "entity_04/packed.png", "animations": {"down": {"frames": ["f08_03", "f08_04"], "fps": 8, "loop": true, "confidence": 0.68, "source_row": 8}, "jump": {"frames": ["f09_00", "f09_01", "f09_02"], "fps": 10, "loop": false, "confidence": 0.52, "source_row": 9}, "walk": {"frames": ["f10_00", "f10_01", "f10_02", "f10_03", "f10_04", "f10_05"], "fps": 10, "loop": true, "confidence": 0.58, "source_row": 10}, "hit": {"frames": ["f11_00", "f11_01", "f11_02"], "fps": 9, "loop": false, "confidence": 0.5, "source_row": 11}}, "frameSize": {"w": 150, "h": 92}}, {"id": "entity_05", "type": "character", "description": "Auto-clustered character", "frameCount": 3, "atlas": "entity_05/atlas.json", "image": "entity_05/packed.png", "animations": {"idle": {"frames": ["f13_03"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 13}, "idle_2": {"frames": ["f14_00"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 14}, "idle_3": {"frames": ["f15_04"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 15}}, "frameSize": {"w": 161, "h": 40}}, {"id": "entity_06", "type": "effect", "description": "Auto-clustered effect", "frameCount": 1, "atlas": "entity_06/atlas.json", "image": "entity_06/packed.png", "animations": {"special": {"frames": ["f16_01"], "fps": 12, "loop": false, "confidence": 0.55, "source_row": 16}}, "frameSize": {"w": 37, "h": 29}}, {"id": "entity_07", "type": "character", "description": "Auto-clustered character", "frameCount": 9, "atlas": "entity_07/atlas.json", "image": "entity_07/packed.png", "animations": {"knockdown": {"frames": ["f17_00", "f17_01", "f17_02", "f17_03", "f17_04"], "fps": 8, "loop": false, "confidence": 0.68, "source_row": 17}, "knockdown_2": {"frames": ["f18_00", "f18_01", "f18_02"], "fps": 8, "loop": false, "confidence": 0.68, "source_row": 18}, "idle": {"frames": ["f19_00"], "fps": 6, "loop": true, "confidence": 0.6, "source_row": 19}}, "frameSize": {"w": 142, "h": 139}}, {"id": "entity_08", "type": "portrait", "description": "Auto-clustered portrait", "frameCount": 2, "atlas": "entity_08/atlas.json", "image": "entity_08/packed.png", "animations": {"idle": {"frames": ["f20_00"], "fps": 1, "loop": true, "confidence": 0.5, "source_row": 20}, "idle_2": {"frames": ["f21_00"], "fps": 1, "loop": true, "confidence": 0.5, "source_row": 21}}, "frameSize": {"w": 632, "h": 235}}, {"id": "entity_09", "type": "effect", "description": "Auto-clustered effect", "frameCount": 1, "atlas": "entity_09/atlas.json", "image": "entity_09/packed.png", "animations": {"special": {"frames": ["f20_01"], "fps": 12, "loop": false, "confidence": 0.55, "source_row": 20}}, "frameSize": {"w": 36, "h": 33}}]};
+    const app = document.getElementById("app");
+    const speed = document.getElementById("speed");
+    const step = document.getElementById("step");
+    const pause = document.getElementById("pause");
+    const filter = document.getElementById("entityFilter");
+    let paused = false;
+    let forceStep = 0;
+    const players = [];
+
+    for (const entity of DATA.entities) {
+      const option = document.createElement("option");
+      option.value = entity.id;
+      option.textContent = `${entity.id} (${entity.type})`;
+      filter.appendChild(option);
+      const section = document.createElement("section");
+      section.dataset.entity = entity.id;
+      section.innerHTML = `<h2>${entity.id} · ${entity.type} · ${entity.frameCount} frames</h2><div class="grid"></div>`;
+      app.appendChild(section);
+      const grid = section.querySelector(".grid");
+      const image = new Image();
+      image.src = entity.image;
+      for (const [name, anim] of Object.entries(entity.animations)) {
+        const card = document.createElement("article");
+        card.className = `card ${anim.confidence < 0.7 ? "review" : ""}`;
+        card.innerHTML = `<canvas width="160" height="132"></canvas><div class="meta"><span class="name">${name}</span><span>${anim.fps}fps ${anim.loop ? "loop" : "once"}</span></div><div class="meta"><span>row ${anim.source_row}</span><span>confidence ${Number(anim.confidence).toFixed(2)}</span></div>`;
+        grid.appendChild(card);
+        players.push({ entity, image, anim, name, canvas: card.querySelector("canvas"), time: 0, index: 0 });
+      }
+    }
+
+    filter.addEventListener("change", () => {
+      document.querySelectorAll("section").forEach(section => {
+        section.style.display = !filter.value || section.dataset.entity === filter.value ? "" : "none";
+      });
+    });
+    step.addEventListener("click", () => { forceStep++; });
+    pause.addEventListener("click", () => {
+      paused = !paused;
+      pause.textContent = paused ? "Play" : "Pause";
+    });
+
+    let last = performance.now();
+    requestAnimationFrame(tick);
+    function tick(now) {
+      const dt = Math.min(0.1, (now - last) / 1000);
+      last = now;
+      for (const player of players) drawPlayer(player, dt);
+      forceStep = 0;
+      requestAnimationFrame(tick);
+    }
+
+    function drawPlayer(player, dt) {
+      const ctx = player.canvas.getContext("2d");
+      const frames = player.anim.frames;
+      if (!frames.length) return;
+      if (!paused) {
+        player.time += dt * Number(speed.value);
+        const frameDuration = 1 / Math.max(1, player.anim.fps);
+        while (player.time >= frameDuration) {
+          player.time -= frameDuration;
+          player.index++;
+          if (player.index >= frames.length) player.index = player.anim.loop ? 0 : frames.length - 1;
+        }
+      }
+      if (forceStep) player.index = (player.index + forceStep) % frames.length;
+      const frameId = frames[player.index];
+      const frame = player.entity.frameSize;
+      const defs = player.entity._defs || {};
+      if (!player.entity._defsLoaded) {
+        fetch(player.entity.atlas).then(r => r.json()).then(a => { player.entity._defs = a.frames; player.entity._defsLoaded = true; });
+      }
+      const def = defs[frameId] || { x: 0, y: 0, w: frame.w, h: frame.h };
+      ctx.clearRect(0, 0, player.canvas.width, player.canvas.height);
+      const scale = Math.min(player.canvas.width / def.w, player.canvas.height / def.h) * 0.9;
+      const dw = def.w * scale;
+      const dh = def.h * scale;
+      const dx = (player.canvas.width - dw) / 2;
+      const dy = player.canvas.height - dh - 8;
+      if (player.image.complete && def) ctx.drawImage(player.image, def.x, def.y, def.w, def.h, dx, dy, dw, dh);
+    }
+  </script>
+</body>
+</html>

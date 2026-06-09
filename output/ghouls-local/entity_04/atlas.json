@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "app": "sprite-forge",
+    "version": "0.1.0",
+    "source": "/Volumes/mac 1/github/sprite2asset-maker/assets/Ghouls 'n Ghosts-Arthur & Princess.png",
+    "frame_size": {
+      "w": 150,
+      "h": 92
+    },
+    "sheet": "packed.png",
+    "generated_at": "2026-06-10T08:08:27.382521+09:00",
+    "entity": {
+      "id": "entity_04",
+      "type": "character"
+    }
+  },
+  "frames": {
+    "f08_03": {
+      "x": 0,
+      "y": 0,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f08_04": {
+      "x": 150,
+      "y": 0,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f09_00": {
+      "x": 300,
+      "y": 0,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f09_01": {
+      "x": 450,
+      "y": 0,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f09_02": {
+      "x": 0,
+      "y": 92,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f10_00": {
+      "x": 150,
+      "y": 92,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f10_01": {
+      "x": 300,
+      "y": 92,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f10_02": {
+      "x": 450,
+      "y": 92,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f10_03": {
+      "x": 0,
+      "y": 184,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f10_04": {
+      "x": 150,
+      "y": 184,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f10_05": {
+      "x": 300,
+      "y": 184,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f11_00": {
+      "x": 450,
+      "y": 184,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f11_01": {
+      "x": 0,
+      "y": 276,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    },
+    "f11_02": {
+      "x": 150,
+      "y": 276,
+      "w": 150,
+      "h": 92,
+      "offset_y": 0
+    }
+  },
+  "animations": {
+    "down": {
+      "frames": [
+        "f08_03",
+        "f08_04"
+      ],
+      "fps": 8,
+      "loop": true,
+      "confidence": 0.68,
+      "source_row": 8
+    },
+    "jump": {
+      "frames": [
+        "f09_00",
+        "f09_01",
+        "f09_02"
+      ],
+      "fps": 10,
+      "loop": false,
+      "confidence": 0.52,
+      "source_row": 9
+    },
+    "walk": {
+      "frames": [
+        "f10_00",
+        "f10_01",
+        "f10_02",
+        "f10_03",
+        "f10_04",
+        "f10_05"
+      ],
+      "fps": 10,
+      "loop": true,
+      "confidence": 0.58,
+      "source_row": 10
+    },
+    "hit": {
+      "frames": [
+        "f11_00",
+        "f11_01",
+        "f11_02"
+      ],
+      "fps": 9,
+      "loop": false,
+      "confidence": 0.5,
+      "source_row": 11
+    }
+  },
+  "warnings": []
+}

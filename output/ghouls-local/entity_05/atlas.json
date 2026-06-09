@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "app": "sprite-forge",
+    "version": "0.1.0",
+    "source": "/Volumes/mac 1/github/sprite2asset-maker/assets/Ghouls 'n Ghosts-Arthur & Princess.png",
+    "frame_size": {
+      "w": 161,
+      "h": 40
+    },
+    "sheet": "packed.png",
+    "generated_at": "2026-06-10T08:08:27.383782+09:00",
+    "entity": {
+      "id": "entity_05",
+      "type": "character"
+    }
+  },
+  "frames": {
+    "f13_03": {
+      "x": 0,
+      "y": 0,
+      "w": 161,
+      "h": 40,
+      "offset_y": 0
+    },
+    "f14_00": {
+      "x": 161,
+      "y": 0,
+      "w": 161,
+      "h": 40,
+      "offset_y": 0
+    },
+    "f15_04": {
+      "x": 0,
+      "y": 40,
+      "w": 161,
+      "h": 40,
+      "offset_y": 0
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "f13_03"
+      ],
+      "fps": 6,
+      "loop": true,
+      "confidence": 0.6,
+      "source_row": 13
+    },
+    "idle_2": {
+      "frames": [
+        "f14_00"
+      ],
+      "fps": 6,
+      "loop": true,
+      "confidence": 0.6,
+      "source_row": 14
+    },
+    "idle_3": {
+      "frames": [
+        "f15_04"
+      ],
+      "fps": 6,
+      "loop": true,
+      "confidence": 0.6,
+      "source_row": 15
+    }
+  },
+  "warnings": []
+}

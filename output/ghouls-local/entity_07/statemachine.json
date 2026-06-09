@@ -1,0 +1,36 @@
+{
+  "initial": "idle",
+  "rules": [
+    {
+      "from": "*",
+      "on": "hit_received",
+      "to": "hit",
+      "interrupt": true
+    },
+    {
+      "from": "hit",
+      "on": "anim_end",
+      "to": "idle"
+    },
+    {
+      "from": "knockdown",
+      "on": "anim_end",
+      "to": "idle"
+    },
+    {
+      "from": "down",
+      "on": "timer:1000ms",
+      "to": "idle"
+    },
+    {
+      "from": "getup",
+      "on": "anim_end",
+      "to": "idle"
+    },
+    {
+      "from": "knockdown_2",
+      "on": "anim_end",
+      "to": "idle"
+    }
+  ]
+}

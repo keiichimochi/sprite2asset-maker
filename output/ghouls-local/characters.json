@@ -1,0 +1,223 @@
+{
+  "characters": [
+    {
+      "id": "entity_01",
+      "type": "character",
+      "description": "Auto-clustered character",
+      "frame_count": 29,
+      "rows": [
+        0,
+        1,
+        2,
+        12,
+        13,
+        15
+      ],
+      "frames": [
+        "f00_00",
+        "f00_01",
+        "f00_02",
+        "f00_03",
+        "f00_04",
+        "f01_00",
+        "f01_01",
+        "f01_02",
+        "f01_03",
+        "f01_04",
+        "f01_05",
+        "f01_06",
+        "f01_07",
+        "f01_08",
+        "f02_00",
+        "f02_01",
+        "f02_02",
+        "f02_03",
+        "f02_04",
+        "f12_00",
+        "f12_01",
+        "f12_02",
+        "f12_03",
+        "f12_04",
+        "f12_05",
+        "f13_00",
+        "f13_01",
+        "f13_02",
+        "f15_03"
+      ]
+    },
+    {
+      "id": "entity_02",
+      "type": "character",
+      "description": "Auto-clustered character",
+      "frame_count": 23,
+      "rows": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        15,
+        16,
+        19
+      ],
+      "frames": [
+        "f02_05",
+        "f02_06",
+        "f03_00",
+        "f03_01",
+        "f03_02",
+        "f04_00",
+        "f04_01",
+        "f04_02",
+        "f04_03",
+        "f04_04",
+        "f04_05",
+        "f05_00",
+        "f06_00",
+        "f06_01",
+        "f06_02",
+        "f06_03",
+        "f06_04",
+        "f06_05",
+        "f15_00",
+        "f15_01",
+        "f15_02",
+        "f16_00",
+        "f19_01"
+      ]
+    },
+    {
+      "id": "entity_03",
+      "type": "character",
+      "description": "Auto-clustered character",
+      "frame_count": 11,
+      "rows": [
+        2,
+        7,
+        8,
+        9
+      ],
+      "frames": [
+        "f02_07",
+        "f07_00",
+        "f07_01",
+        "f07_02",
+        "f08_00",
+        "f08_01",
+        "f08_02",
+        "f09_03",
+        "f09_04",
+        "f09_05",
+        "f09_06"
+      ]
+    },
+    {
+      "id": "entity_04",
+      "type": "character",
+      "description": "Auto-clustered character",
+      "frame_count": 14,
+      "rows": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "frames": [
+        "f08_03",
+        "f08_04",
+        "f09_00",
+        "f09_01",
+        "f09_02",
+        "f10_00",
+        "f10_01",
+        "f10_02",
+        "f10_03",
+        "f10_04",
+        "f10_05",
+        "f11_00",
+        "f11_01",
+        "f11_02"
+      ]
+    },
+    {
+      "id": "entity_05",
+      "type": "character",
+      "description": "Auto-clustered character",
+      "frame_count": 3,
+      "rows": [
+        13,
+        14,
+        15
+      ],
+      "frames": [
+        "f13_03",
+        "f14_00",
+        "f15_04"
+      ]
+    },
+    {
+      "id": "entity_06",
+      "type": "effect",
+      "description": "Auto-clustered effect",
+      "frame_count": 1,
+      "rows": [
+        16
+      ],
+      "frames": [
+        "f16_01"
+      ]
+    },
+    {
+      "id": "entity_07",
+      "type": "character",
+      "description": "Auto-clustered character",
+      "frame_count": 9,
+      "rows": [
+        17,
+        18,
+        19
+      ],
+      "frames": [
+        "f17_00",
+        "f17_01",
+        "f17_02",
+        "f17_03",
+        "f17_04",
+        "f18_00",
+        "f18_01",
+        "f18_02",
+        "f19_00"
+      ]
+    },
+    {
+      "id": "entity_08",
+      "type": "portrait",
+      "description": "Auto-clustered portrait",
+      "frame_count": 2,
+      "rows": [
+        20,
+        21
+      ],
+      "frames": [
+        "f20_00",
+        "f21_00"
+      ]
+    },
+    {
+      "id": "entity_09",
+      "type": "effect",
+      "description": "Auto-clustered effect",
+      "frame_count": 1,
+      "rows": [
+        20
+      ],
+      "frames": [
+        "f20_01"
+      ]
+    }
+  ],
+  "variants": [],
+  "warnings": [
+    "Wide frame could not be split at x=0, y=988, w=624, h=227"
+  ]
+}

@@ -1,0 +1,14 @@
+[project]
+name = "sprite2asset-maker"
+version = "0.1.0"
+description = "SpriteForge-style sprite sheet analyzer and action preview generator"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "opencv-python",
+  "pillow",
+]
+
+[project.scripts]
+sprite-forge = "spriteforge.cli:main"
+

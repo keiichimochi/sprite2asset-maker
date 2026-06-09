@@ -1,0 +1,36 @@
+{
+  "initial": "down",
+  "rules": [
+    {
+      "from": "*",
+      "on": "hit_received",
+      "to": "hit",
+      "interrupt": true
+    },
+    {
+      "from": "hit",
+      "on": "anim_end",
+      "to": "down"
+    },
+    {
+      "from": "knockdown",
+      "on": "anim_end",
+      "to": "down"
+    },
+    {
+      "from": "down",
+      "on": "timer:1000ms",
+      "to": "down"
+    },
+    {
+      "from": "getup",
+      "on": "anim_end",
+      "to": "down"
+    },
+    {
+      "from": "jump",
+      "on": "anim_end",
+      "to": "down"
+    }
+  ]
+}

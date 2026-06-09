@@ -1,0 +1,411 @@
+## Run
+input: /Volumes/mac 1/github/sprite2asset-maker/assets/Ghouls 'n Ghosts-Arthur & Princess.png
+output: /Volumes/mac 1/github/sprite2asset-maker/output/ghouls-local
+bg_threshold: 30
+dilate_size: 7
+dilate_iter: 2
+min_area_ratio: 0.0005
+cluster_threshold: 0.42
+single_character: False
+image_size: 624x1215
+image_mode: RGBA
+
+## Foreground Mask
+foreground_pixels: 137988
+foreground_ratio: 0.182004
+
+## Slicer
+contour_count_raw: 69
+min_area: 379
+accepted_boxes_before_split: 69
+rejected_contours: 0
+box_before_split[000]: x=10 y=2 w=85 h=60 area=3895
+box_before_split[001]: x=100 y=13 w=50 h=43 area=1692
+box_before_split[002]: x=222 y=13 w=50 h=43 area=1497
+box_before_split[003]: x=146 y=15 w=75 h=47 area=2732
+box_before_split[004]: x=277 y=15 w=42 h=47 area=1399
+box_before_split[005]: x=329 y=46 w=194 h=56 area=7004
+box_before_split[006]: x=69 y=62 w=104 h=46 area=3351
+box_before_split[007]: x=176 y=64 w=39 h=46 area=1467
+box_before_split[008]: x=14 y=69 w=44 h=33 area=1082
+box_before_split[009]: x=292 y=90 w=250 h=68 area=10005
+box_before_split[010]: x=202 y=100 w=84 h=58 area=3070
+box_before_split[011]: x=10 y=108 w=131 h=106 area=8747
+box_before_split[012]: x=106 y=125 w=95 h=33 area=2441
+box_before_split[013]: x=222 y=163 w=50 h=46 area=1564
+box_before_split[014]: x=276 y=165 w=44 h=49 area=1483
+box_before_split[015]: x=145 y=166 w=76 h=96 area=4497
+box_before_split[016]: x=452 y=195 w=43 h=46 area=1391
+box_before_split[017]: x=329 y=196 w=118 h=58 area=4880
+box_before_split[018]: x=496 y=197 w=44 h=33 area=1178
+box_before_split[019]: x=68 y=213 w=106 h=47 area=3542
+box_before_split[020]: x=15 y=219 w=44 h=35 area=1145
+box_before_split[021]: x=107 y=252 w=180 h=58 area=5823
+box_before_split[022]: x=402 y=257 w=119 h=53 area=4616
+box_before_split[023]: x=7 y=260 w=134 h=106 area=9370
+box_before_split[024]: x=291 y=261 w=105 h=49 area=3456
+box_before_split[025]: x=222 y=313 w=50 h=48 area=1654
+box_before_split[026]: x=145 y=315 w=80 h=99 area=4847
+box_before_split[027]: x=276 y=315 w=44 h=51 area=1622
+box_before_split[028]: x=452 y=346 w=89 h=47 area=2750
+box_before_split[029]: x=327 y=351 w=122 h=55 area=5054
+box_before_split[030]: x=68 y=365 w=106 h=47 area=3704
+box_before_split[031]: x=15 y=369 w=44 h=37 area=1200
+box_before_split[032]: x=402 y=403 w=87 h=59 area=4095
+box_before_split[033]: x=13 y=404 w=274 h=98 area=15220
+box_before_split[034]: x=291 y=413 w=105 h=49 area=3598
+box_before_split[035]: x=492 y=418 w=122 h=44 area=4286
+box_before_split[036]: x=205 y=500 w=64 h=40 area=2216
+box_before_split[037]: x=309 y=500 w=33 h=40 area=1153
+box_before_split[038]: x=273 y=501 w=35 h=39 area=1185
+box_before_split[039]: x=346 y=501 w=68 h=41 area=1557
+box_before_split[040]: x=12 y=502 w=283 h=88 area=15931
+box_before_split[041]: x=170 y=504 w=31 h=38 area=914
+box_before_split[042]: x=416 y=514 w=78 h=28 area=1570
+box_before_split[043]: x=339 y=571 w=114 h=51 area=4571
+box_before_split[044]: x=454 y=575 w=77 h=42 area=2226
+box_before_split[045]: x=78 y=594 w=52 h=41 area=1718
+box_before_split[046]: x=133 y=594 w=44 h=41 area=1424
+box_before_split[047]: x=21 y=598 w=54 h=32 area=1276
+box_before_split[048]: x=188 y=598 w=43 h=40 area=1360
+box_before_split[049]: x=210 y=631 w=76 h=55 area=2880
+box_before_split[050]: x=2 y=639 w=276 h=211 area=30537
+box_before_split[051]: x=293 y=642 w=46 h=44 area=1625
+box_before_split[052]: x=342 y=649 w=53 h=37 area=1453
+box_before_split[053]: x=427 y=666 w=138 h=32 area=3245
+box_before_split[054]: x=441 y=699 w=109 h=21 area=2013
+box_before_split[055]: x=419 y=721 w=153 h=30 area=3539
+box_before_split[056]: x=175 y=795 w=104 h=50 area=3351
+box_before_split[057]: x=378 y=803 w=85 h=34 area=2281
+box_before_split[058]: x=287 y=809 w=88 h=37 area=2348
+box_before_split[059]: x=466 y=814 w=29 h=21 area=442
+box_before_split[060]: x=6 y=850 w=422 h=68 area=16447
+box_before_split[061]: x=427 y=851 w=117 h=59 area=4617
+box_before_split[062]: x=124 y=922 w=209 h=56 area=8194
+box_before_split[063]: x=19 y=923 w=134 h=131 area=11827
+box_before_split[064]: x=336 y=926 w=94 h=52 area=3812
+box_before_split[065]: x=0 y=988 w=624 h=227 area=66465
+box_before_split[066]: x=161 y=988 w=34 h=49 area=1345
+box_before_split[067]: x=54 y=1049 w=143 h=37 area=4001
+box_before_split[068]: x=358 y=1052 w=28 h=25 area=594
+median_box_width_before_split: 85.00
+wide_box_candidate: x=0 y=988 w=624 h=227 area=66465 valley_columns=11 cuts=[]
+wide_box_candidate: x=124 y=922 w=209 h=56 area=8194 valley_columns=58 cuts=[113]
+wide_box_split_part: x=130 y=928 w=106 h=44 area=4664
+wide_box_split_part: x=237 y=928 w=90 h=44 area=3960
+wide_box_candidate: x=6 y=850 w=422 h=68 area=16447 valley_columns=44 cuts=[92, 203, 309]
+wide_box_split_part: x=12 y=860 w=81 h=52 area=4212
+wide_box_split_part: x=105 y=857 w=102 h=47 area=4794
+wide_box_split_part: x=212 y=856 w=96 h=41 area=3936
+wide_box_split_part: x=320 y=856 w=102 h=48 area=4896
+wide_box_candidate: x=2 y=639 w=276 h=211 area=30537 valley_columns=12 cuts=[165]
+wide_box_split_part: x=8 y=645 w=159 h=199 area=31641
+wide_box_split_part: x=167 y=639 w=111 h=200 area=22200
+wide_box_candidate: x=12 y=502 w=283 h=88 area=15931 valley_columns=12 cuts=[41, 141]
+wide_box_split_part: x=18 y=511 w=35 h=73 area=2555
+wide_box_split_part: x=53 y=508 w=100 h=76 area=7600
+wide_box_split_part: x=153 y=506 w=142 h=78 area=11076
+wide_box_candidate: x=13 y=404 w=274 h=98 area=15220 valley_columns=38 cuts=[40, 85, 189]
+wide_box_split_part: x=19 y=418 w=30 h=78 area=2340
+wide_box_split_part: x=59 y=404 w=39 h=84 area=3276
+wide_box_split_part: x=98 y=404 w=104 h=80 area=8320
+wide_box_split_part: x=202 y=404 w=79 h=73 area=5767
+wide_box_candidate: x=107 y=252 w=180 h=58 area=5823 valley_columns=49 cuts=[42, 89, 98, 137]
+wide_box_split_part: x=113 y=252 w=32 h=52 area=1664
+wide_box_split_part: x=156 y=252 w=40 h=52 area=2080
+wide_box_split_part: x=197 y=252 w=8 h=4 area=32
+wide_box_split_part: x=205 y=254 w=36 h=50 area=1800
+wide_box_split_part: x=252 y=258 w=29 h=46 area=1334
+wide_box_candidate: x=292 y=90 w=250 h=68 area=10005 valley_columns=60 cuts=[48, 56, 103, 158, 181, 203]
+wide_box_split_part: x=298 y=115 w=39 h=36 area=1404
+wide_box_split_part: x=343 y=90 w=5 h=6 area=30
+wide_box_split_part: x=349 y=124 w=41 h=28 area=1148
+wide_box_split_part: x=402 y=90 w=45 h=56 area=2520
+wide_box_split_part: x=456 y=96 w=16 h=52 area=832
+wide_box_split_part: x=476 y=96 w=16 h=52 area=832
+wide_box_split_part: x=500 y=96 w=36 h=53 area=1908
+wide_box_candidate: x=329 y=46 w=194 h=56 area=7004 valley_columns=54 cuts=[38, 78, 118, 155]
+wide_box_split_part: x=335 y=54 w=28 h=42 area=1176
+wide_box_split_part: x=373 y=52 w=30 h=36 area=1080
+wide_box_split_part: x=413 y=54 w=28 h=42 area=1176
+wide_box_split_part: x=452 y=52 w=28 h=50 area=1400
+wide_box_split_part: x=488 y=53 w=35 h=49 area=1715
+boxes_after_split: 93
+row_count: 22
+row[00]: count=5 cy_mean=35.60 h_median=47.00 boxes=[(10, 2, 85, 60), (100, 13, 50, 43), (146, 15, 75, 47), (222, 13, 50, 43), (277, 15, 42, 47)]
+row[01]: count=9 cy_mean=80.56 h_median=42.00 boxes=[(14, 69, 44, 33), (69, 62, 104, 46), (176, 64, 39, 46), (335, 54, 28, 42), (343, 90, 5, 6), (373, 52, 30, 36), (413, 54, 28, 42), (452, 52, 28, 50), (488, 53, 35, 49)]
+row[02]: count=8 cy_mean=128.25 h_median=52.00 boxes=[(106, 125, 95, 33), (202, 100, 84, 58), (298, 115, 39, 36), (349, 124, 41, 28), (402, 90, 45, 56), (456, 96, 16, 52), (476, 96, 16, 52), (500, 96, 36, 53)]
+row[03]: count=3 cy_mean=178.83 h_median=49.00 boxes=[(10, 108, 131, 106), (222, 163, 50, 46), (276, 165, 44, 49)]
+row[04]: count=6 cy_mean=223.92 h_median=46.50 boxes=[(15, 219, 44, 35), (68, 213, 106, 47), (145, 166, 76, 96), (329, 196, 118, 58), (452, 195, 43, 46), (496, 197, 44, 33)]
+row[05]: count=1 cy_mean=254.00 h_median=4.00 boxes=[(197, 252, 8, 4)]
+row[06]: count=6 cy_mean=280.83 h_median=51.00 boxes=[(113, 252, 32, 52), (156, 252, 40, 52), (205, 254, 36, 50), (252, 258, 29, 46), (291, 261, 105, 49), (402, 257, 119, 53)]
+row[07]: count=3 cy_mean=330.17 h_median=51.00 boxes=[(7, 260, 134, 106), (222, 313, 50, 48), (276, 315, 44, 51)]
+row[08]: count=5 cy_mean=377.70 h_median=47.00 boxes=[(15, 369, 44, 37), (68, 365, 106, 47), (145, 315, 80, 99), (327, 351, 122, 55), (452, 346, 89, 47)]
+row[09]: count=7 cy_mean=442.50 h_median=73.00 boxes=[(19, 418, 30, 78), (59, 404, 39, 84), (98, 404, 104, 80), (202, 404, 79, 73), (291, 413, 105, 49), (402, 403, 87, 59), (492, 418, 122, 44)]
+row[10]: count=6 cy_mean=522.17 h_median=39.50 boxes=[(170, 504, 31, 38), (205, 500, 64, 40), (273, 501, 35, 39), (309, 500, 33, 40), (346, 501, 68, 41), (416, 514, 78, 28)]
+row[11]: count=3 cy_mean=546.17 h_median=76.00 boxes=[(18, 511, 35, 73), (53, 508, 100, 76), (153, 506, 142, 78)]
+row[12]: count=6 cy_mean=608.92 h_median=41.00 boxes=[(21, 598, 54, 32), (78, 594, 52, 41), (133, 594, 44, 41), (188, 598, 43, 40), (339, 571, 114, 51), (454, 575, 77, 42)]
+row[13]: count=4 cy_mean=668.00 h_median=40.50 boxes=[(210, 631, 76, 55), (293, 642, 46, 44), (342, 649, 53, 37), (427, 666, 138, 32)]
+row[14]: count=1 cy_mean=709.50 h_median=21.00 boxes=[(441, 699, 109, 21)]
+row[15]: count=5 cy_mean=771.90 h_median=50.00 boxes=[(8, 645, 159, 199), (167, 639, 111, 200), (175, 795, 104, 50), (378, 803, 85, 34), (419, 721, 153, 30)]
+row[16]: count=2 cy_mean=826.00 h_median=29.00 boxes=[(287, 809, 88, 37), (466, 814, 29, 21)]
+row[17]: count=5 cy_mean=880.70 h_median=48.00 boxes=[(12, 860, 81, 52), (105, 857, 102, 47), (212, 856, 96, 41), (320, 856, 102, 48), (427, 851, 117, 59)]
+row[18]: count=3 cy_mean=950.67 h_median=44.00 boxes=[(130, 928, 106, 44), (237, 928, 90, 44), (336, 926, 94, 52)]
+row[19]: count=2 cy_mean=1000.50 h_median=90.00 boxes=[(19, 923, 134, 131), (161, 988, 34, 49)]
+row[20]: count=2 cy_mean=1066.00 h_median=31.00 boxes=[(54, 1049, 143, 37), (358, 1052, 28, 25)]
+row[21]: count=1 cy_mean=1101.50 h_median=227.00 boxes=[(0, 988, 624, 227)]
+frame_count: 93
+frame: id=f00_00 row=0 col=0 bbox=(10,2,85,60) area=3895
+frame: id=f00_01 row=0 col=1 bbox=(100,13,50,43) area=1692
+frame: id=f00_02 row=0 col=2 bbox=(146,15,75,47) area=2732
+frame: id=f00_03 row=0 col=3 bbox=(222,13,50,43) area=1497
+frame: id=f00_04 row=0 col=4 bbox=(277,15,42,47) area=1399
+frame: id=f01_00 row=1 col=0 bbox=(14,69,44,33) area=1082
+frame: id=f01_01 row=1 col=1 bbox=(69,62,104,46) area=3351
+frame: id=f01_02 row=1 col=2 bbox=(176,64,39,46) area=1467
+frame: id=f01_03 row=1 col=3 bbox=(335,54,28,42) area=1176
+frame: id=f01_04 row=1 col=4 bbox=(343,90,5,6) area=30
+frame: id=f01_05 row=1 col=5 bbox=(373,52,30,36) area=1080
+frame: id=f01_06 row=1 col=6 bbox=(413,54,28,42) area=1176
+frame: id=f01_07 row=1 col=7 bbox=(452,52,28,50) area=1400
+frame: id=f01_08 row=1 col=8 bbox=(488,53,35,49) area=1715
+frame: id=f02_00 row=2 col=0 bbox=(106,125,95,33) area=2441
+frame: id=f02_01 row=2 col=1 bbox=(202,100,84,58) area=3070
+frame: id=f02_02 row=2 col=2 bbox=(298,115,39,36) area=1404
+frame: id=f02_03 row=2 col=3 bbox=(349,124,41,28) area=1148
+frame: id=f02_04 row=2 col=4 bbox=(402,90,45,56) area=2520
+frame: id=f02_05 row=2 col=5 bbox=(456,96,16,52) area=832
+frame: id=f02_06 row=2 col=6 bbox=(476,96,16,52) area=832
+frame: id=f02_07 row=2 col=7 bbox=(500,96,36,53) area=1908
+frame: id=f03_00 row=3 col=0 bbox=(10,108,131,106) area=8747
+frame: id=f03_01 row=3 col=1 bbox=(222,163,50,46) area=1564
+frame: id=f03_02 row=3 col=2 bbox=(276,165,44,49) area=1483
+frame: id=f04_00 row=4 col=0 bbox=(15,219,44,35) area=1145
+frame: id=f04_01 row=4 col=1 bbox=(68,213,106,47) area=3542
+frame: id=f04_02 row=4 col=2 bbox=(145,166,76,96) area=4497
+frame: id=f04_03 row=4 col=3 bbox=(329,196,118,58) area=4880
+frame: id=f04_04 row=4 col=4 bbox=(452,195,43,46) area=1391
+frame: id=f04_05 row=4 col=5 bbox=(496,197,44,33) area=1178
+frame: id=f05_00 row=5 col=0 bbox=(197,252,8,4) area=32
+frame: id=f06_00 row=6 col=0 bbox=(113,252,32,52) area=1664
+frame: id=f06_01 row=6 col=1 bbox=(156,252,40,52) area=2080
+frame: id=f06_02 row=6 col=2 bbox=(205,254,36,50) area=1800
+frame: id=f06_03 row=6 col=3 bbox=(252,258,29,46) area=1334
+frame: id=f06_04 row=6 col=4 bbox=(291,261,105,49) area=3456
+frame: id=f06_05 row=6 col=5 bbox=(402,257,119,53) area=4616
+frame: id=f07_00 row=7 col=0 bbox=(7,260,134,106) area=9370
+frame: id=f07_01 row=7 col=1 bbox=(222,313,50,48) area=1654
+frame: id=f07_02 row=7 col=2 bbox=(276,315,44,51) area=1622
+frame: id=f08_00 row=8 col=0 bbox=(15,369,44,37) area=1200
+frame: id=f08_01 row=8 col=1 bbox=(68,365,106,47) area=3704
+frame: id=f08_02 row=8 col=2 bbox=(145,315,80,99) area=4847
+frame: id=f08_03 row=8 col=3 bbox=(327,351,122,55) area=5054
+frame: id=f08_04 row=8 col=4 bbox=(452,346,89,47) area=2750
+frame: id=f09_00 row=9 col=0 bbox=(19,418,30,78) area=2340
+frame: id=f09_01 row=9 col=1 bbox=(59,404,39,84) area=3276
+frame: id=f09_02 row=9 col=2 bbox=(98,404,104,80) area=8320
+frame: id=f09_03 row=9 col=3 bbox=(202,404,79,73) area=5767
+frame: id=f09_04 row=9 col=4 bbox=(291,413,105,49) area=3598
+frame: id=f09_05 row=9 col=5 bbox=(402,403,87,59) area=4095
+frame: id=f09_06 row=9 col=6 bbox=(492,418,122,44) area=4286
+frame: id=f10_00 row=10 col=0 bbox=(170,504,31,38) area=914
+frame: id=f10_01 row=10 col=1 bbox=(205,500,64,40) area=2216
+frame: id=f10_02 row=10 col=2 bbox=(273,501,35,39) area=1185
+frame: id=f10_03 row=10 col=3 bbox=(309,500,33,40) area=1153
+frame: id=f10_04 row=10 col=4 bbox=(346,501,68,41) area=1557
+frame: id=f10_05 row=10 col=5 bbox=(416,514,78,28) area=1570
+frame: id=f11_00 row=11 col=0 bbox=(18,511,35,73) area=2555
+frame: id=f11_01 row=11 col=1 bbox=(53,508,100,76) area=7600
+frame: id=f11_02 row=11 col=2 bbox=(153,506,142,78) area=11076
+frame: id=f12_00 row=12 col=0 bbox=(21,598,54,32) area=1276
+frame: id=f12_01 row=12 col=1 bbox=(78,594,52,41) area=1718
+frame: id=f12_02 row=12 col=2 bbox=(133,594,44,41) area=1424
+frame: id=f12_03 row=12 col=3 bbox=(188,598,43,40) area=1360
+frame: id=f12_04 row=12 col=4 bbox=(339,571,114,51) area=4571
+frame: id=f12_05 row=12 col=5 bbox=(454,575,77,42) area=2226
+frame: id=f13_00 row=13 col=0 bbox=(210,631,76,55) area=2880
+frame: id=f13_01 row=13 col=1 bbox=(293,642,46,44) area=1625
+frame: id=f13_02 row=13 col=2 bbox=(342,649,53,37) area=1453
+frame: id=f13_03 row=13 col=3 bbox=(427,666,138,32) area=3245
+frame: id=f14_00 row=14 col=0 bbox=(441,699,109,21) area=2013
+frame: id=f15_00 row=15 col=0 bbox=(8,645,159,199) area=31641
+frame: id=f15_01 row=15 col=1 bbox=(167,639,111,200) area=22200
+frame: id=f15_02 row=15 col=2 bbox=(175,795,104,50) area=3351
+frame: id=f15_03 row=15 col=3 bbox=(378,803,85,34) area=2281
+frame: id=f15_04 row=15 col=4 bbox=(419,721,153,30) area=3539
+frame: id=f16_00 row=16 col=0 bbox=(287,809,88,37) area=2348
+frame: id=f16_01 row=16 col=1 bbox=(466,814,29,21) area=442
+frame: id=f17_00 row=17 col=0 bbox=(12,860,81,52) area=4212
+frame: id=f17_01 row=17 col=1 bbox=(105,857,102,47) area=4794
+frame: id=f17_02 row=17 col=2 bbox=(212,856,96,41) area=3936
+frame: id=f17_03 row=17 col=3 bbox=(320,856,102,48) area=4896
+frame: id=f17_04 row=17 col=4 bbox=(427,851,117,59) area=4617
+frame: id=f18_00 row=18 col=0 bbox=(130,928,106,44) area=4664
+frame: id=f18_01 row=18 col=1 bbox=(237,928,90,44) area=3960
+frame: id=f18_02 row=18 col=2 bbox=(336,926,94,52) area=3812
+frame: id=f19_00 row=19 col=0 bbox=(19,923,134,131) area=11827
+frame: id=f19_01 row=19 col=1 bbox=(161,988,34,49) area=1345
+frame: id=f20_00 row=20 col=0 bbox=(54,1049,143,37) area=4001
+frame: id=f20_01 row=20 col=1 bbox=(358,1052,28,25) area=594
+frame: id=f21_00 row=21 col=0 bbox=(0,988,624,227) area=66465
+
+## Clustering
+input_frames: 93
+threshold: 0.42
+merge[000]: distance=0.0000 left=['f01_03'] right=['f01_06']
+merge[001]: distance=0.0050 left=['f06_01'] right=['f06_02']
+merge[002]: distance=0.0102 left=['f14_00'] right=['f15_04']
+merge[003]: distance=0.0125 left=['f04_04'] right=['f06_03']
+merge[004]: distance=0.0128 left=['f17_01'] right=['f17_02']
+merge[005]: distance=0.0143 left=['f12_01'] right=['f12_02']
+merge[006]: distance=0.0171 left=['f03_01'] right=['f06_01', 'f06_02']
+merge[007]: distance=0.0173 left=['f00_02'] right=['f00_04']
+merge[008]: distance=0.0187 left=['f08_01'] right=['f09_04']
+merge[009]: distance=0.0190 left=['f07_01'] right=['f07_02']
+merge[010]: distance=0.0210 left=['f12_01', 'f12_02'] right=['f12_03']
+merge[011]: distance=0.0225 left=['f10_01'] right=['f10_03']
+merge[012]: distance=0.0230 left=['f03_01', 'f06_01', 'f06_02'] right=['f03_02']
+merge[013]: distance=0.0230 left=['f04_01'] right=['f06_05']
+merge[014]: distance=0.0237 left=['f02_06'] right=['f04_04', 'f06_03']
+merge[015]: distance=0.0265 left=['f13_03'] right=['f14_00', 'f15_04']
+merge[016]: distance=0.0269 left=['f01_00'] right=['f02_03']
+merge[017]: distance=0.0272 left=['f04_01', 'f06_05'] right=['f06_04']
+merge[018]: distance=0.0276 left=['f17_00'] right=['f17_04']
+merge[019]: distance=0.0303 left=['f09_00'] right=['f09_02']
+merge[020]: distance=0.0303 left=['f00_02', 'f00_04'] right=['f02_02']
+merge[021]: distance=0.0308 left=['f17_00', 'f17_04'] right=['f17_01', 'f17_02']
+merge[022]: distance=0.0313 left=['f03_01', 'f06_01', 'f06_02', 'f03_02'] right=['f06_00']
+merge[023]: distance=0.0325 left=['f00_02', 'f00_04', 'f02_02'] right=['f02_01']
+merge[024]: distance=0.0326 left=['f01_03', 'f01_06'] right=['f01_05']
+merge[025]: distance=0.0348 left=['f02_06', 'f04_04', 'f06_03'] right=['f04_05']
+merge[026]: distance=0.0364 left=['f00_01'] right=['f00_02', 'f00_04', 'f02_02', 'f02_01']
+merge[027]: distance=0.0372 left=['f08_03'] right=['f08_04']
+merge[028]: distance=0.0390 left=['f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01'] right=['f01_02']
+merge[029]: distance=0.0405 left=['f13_01'] right=['f13_02']
+merge[030]: distance=0.0407 left=['f18_01'] right=['f18_02']
+merge[031]: distance=0.0409 left=['f07_01', 'f07_02'] right=['f08_00']
+merge[032]: distance=0.0438 left=['f17_00', 'f17_04', 'f17_01', 'f17_02'] right=['f17_03']
+merge[033]: distance=0.0454 left=['f04_01', 'f06_05', 'f06_04'] right=['f16_00']
+merge[034]: distance=0.0460 left=['f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02'] right=['f00_03']
+merge[035]: distance=0.0466 left=['f09_00', 'f09_02'] right=['f09_01']
+merge[036]: distance=0.0477 left=['f12_00'] right=['f12_01', 'f12_02', 'f12_03']
+merge[037]: distance=0.0483 left=['f04_01', 'f06_05', 'f06_04', 'f16_00'] right=['f04_03']
+merge[038]: distance=0.0507 left=['f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02', 'f00_03'] right=['f01_01']
+merge[039]: distance=0.0510 left=['f10_01', 'f10_03'] right=['f10_02']
+merge[040]: distance=0.0520 left=['f01_07'] right=['f13_00']
+merge[041]: distance=0.0525 left=['f07_01', 'f07_02', 'f08_00'] right=['f08_01', 'f09_04']
+merge[042]: distance=0.0532 left=['f03_01', 'f06_01', 'f06_02', 'f03_02', 'f06_00'] right=['f04_00']
+merge[043]: distance=0.0566 left=['f12_04'] right=['f12_05']
+merge[044]: distance=0.0573 left=['f12_00', 'f12_01', 'f12_02', 'f12_03'] right=['f13_01', 'f13_02']
+merge[045]: distance=0.0599 left=['f11_00'] right=['f11_02']
+merge[046]: distance=0.0602 left=['f15_00'] right=['f15_01']
+merge[047]: distance=0.0614 left=['f02_05'] right=['f02_06', 'f04_04', 'f06_03', 'f04_05']
+merge[048]: distance=0.0639 left=['f03_01', 'f06_01', 'f06_02', 'f03_02', 'f06_00', 'f04_00'] right=['f04_02']
+merge[049]: distance=0.0650 left=['f00_00'] right=['f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02', 'f00_03', 'f01_01']
+merge[050]: distance=0.0653 left=['f10_04'] right=['f10_05']
+merge[051]: distance=0.0686 left=['f01_00', 'f02_03'] right=['f02_00']
+merge[052]: distance=0.0694 left=['f09_05'] right=['f09_06']
+merge[053]: distance=0.0717 left=['f03_01', 'f06_01', 'f06_02', 'f03_02', 'f06_00', 'f04_00', 'f04_02'] right=['f04_01', 'f06_05', 'f06_04', 'f16_00', 'f04_03']
+merge[054]: distance=0.0732 left=['f07_01', 'f07_02', 'f08_00', 'f08_01', 'f09_04'] right=['f08_02']
+merge[055]: distance=0.0734 left=['f02_07'] right=['f09_05', 'f09_06']
+merge[056]: distance=0.0737 left=['f10_00'] right=['f10_01', 'f10_03', 'f10_02']
+merge[057]: distance=0.0759 left=['f00_00', 'f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02', 'f00_03', 'f01_01'] right=['f02_04']
+merge[058]: distance=0.0779 left=['f18_00'] right=['f18_01', 'f18_02']
+merge[059]: distance=0.0787 left=['f01_07', 'f13_00'] right=['f12_00', 'f12_01', 'f12_02', 'f12_03', 'f13_01', 'f13_02']
+merge[060]: distance=0.0790 left=['f02_05', 'f02_06', 'f04_04', 'f06_03', 'f04_05'] right=['f03_01', 'f06_01', 'f06_02', 'f03_02', 'f06_00', 'f04_00', 'f04_02', 'f04_01', 'f06_05', 'f06_04', 'f16_00', 'f04_03']
+merge[061]: distance=0.0840 left=['f11_00', 'f11_02'] right=['f11_01']
+merge[062]: distance=0.0873 left=['f00_00', 'f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02', 'f00_03', 'f01_01', 'f02_04'] right=['f01_00', 'f02_03', 'f02_00']
+merge[063]: distance=0.0878 left=['f02_07', 'f09_05', 'f09_06'] right=['f07_01', 'f07_02', 'f08_00', 'f08_01', 'f09_04', 'f08_02']
+merge[064]: distance=0.0898 left=['f05_00'] right=['f15_02']
+merge[065]: distance=0.0970 left=['f00_00', 'f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02', 'f00_03', 'f01_01', 'f02_04', 'f01_00', 'f02_03', 'f02_00'] right=['f01_03', 'f01_06', 'f01_05']
+merge[066]: distance=0.1063 left=['f01_07', 'f13_00', 'f12_00', 'f12_01', 'f12_02', 'f12_03', 'f13_01', 'f13_02'] right=['f12_04', 'f12_05']
+merge[067]: distance=0.1072 left=['f02_05', 'f02_06', 'f04_04', 'f06_03', 'f04_05', 'f03_01', 'f06_01', 'f06_02', 'f03_02', 'f06_00', 'f04_00', 'f04_02', 'f04_01', 'f06_05', 'f06_04', 'f16_00', 'f04_03'] right=['f05_00', 'f15_02']
+merge[068]: distance=0.1180 left=['f00_00', 'f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02', 'f00_03', 'f01_01', 'f02_04', 'f01_00', 'f02_03', 'f02_00', 'f01_03', 'f01_06', 'f01_05'] right=['f01_04']
+merge[069]: distance=0.1219 left=['f02_07', 'f09_05', 'f09_06', 'f07_01', 'f07_02', 'f08_00', 'f08_01', 'f09_04', 'f08_02'] right=['f09_03']
+merge[070]: distance=0.1438 left=['f08_03', 'f08_04'] right=['f09_00', 'f09_02', 'f09_01']
+merge[071]: distance=0.1467 left=['f01_07', 'f13_00', 'f12_00', 'f12_01', 'f12_02', 'f12_03', 'f13_01', 'f13_02', 'f12_04', 'f12_05'] right=['f01_08']
+merge[072]: distance=0.1524 left=['f00_00', 'f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02', 'f00_03', 'f01_01', 'f02_04', 'f01_00', 'f02_03', 'f02_00', 'f01_03', 'f01_06', 'f01_05', 'f01_04'] right=['f01_07', 'f13_00', 'f12_00', 'f12_01', 'f12_02', 'f12_03', 'f13_01', 'f13_02', 'f12_04', 'f12_05', 'f01_08']
+merge[073]: distance=0.1765 left=['f03_00'] right=['f19_01']
+merge[074]: distance=0.2008 left=['f17_00', 'f17_04', 'f17_01', 'f17_02', 'f17_03'] right=['f18_00', 'f18_01', 'f18_02']
+merge[075]: distance=0.2322 left=['f02_07', 'f09_05', 'f09_06', 'f07_01', 'f07_02', 'f08_00', 'f08_01', 'f09_04', 'f08_02', 'f09_03'] right=['f07_00']
+merge[076]: distance=0.2381 left=['f02_05', 'f02_06', 'f04_04', 'f06_03', 'f04_05', 'f03_01', 'f06_01', 'f06_02', 'f03_02', 'f06_00', 'f04_00', 'f04_02', 'f04_01', 'f06_05', 'f06_04', 'f16_00', 'f04_03', 'f05_00', 'f15_02'] right=['f03_00', 'f19_01']
+merge[077]: distance=0.2788 left=['f02_05', 'f02_06', 'f04_04', 'f06_03', 'f04_05', 'f03_01', 'f06_01', 'f06_02', 'f03_02', 'f06_00', 'f04_00', 'f04_02', 'f04_01', 'f06_05', 'f06_04', 'f16_00', 'f04_03', 'f05_00', 'f15_02', 'f03_00', 'f19_01'] right=['f15_00', 'f15_01']
+merge[078]: distance=0.2939 left=['f08_03', 'f08_04', 'f09_00', 'f09_02', 'f09_01'] right=['f11_00', 'f11_02', 'f11_01']
+merge[079]: distance=0.2999 left=['f10_00', 'f10_01', 'f10_03', 'f10_02'] right=['f10_04', 'f10_05']
+merge[080]: distance=0.3103 left=['f00_00', 'f00_01', 'f00_02', 'f00_04', 'f02_02', 'f02_01', 'f01_02', 'f00_03', 'f01_01', 'f02_04', 'f01_00', 'f02_03', 'f02_00', 'f01_03', 'f01_06', 'f01_05', 'f01_04', 'f01_07', 'f13_00', 'f12_00', 'f12_01', 'f12_02', 'f12_03', 'f13_01', 'f13_02', 'f12_04', 'f12_05', 'f01_08'] right=['f15_03']
+merge[081]: distance=0.3286 left=['f20_00'] right=['f21_00']
+merge[082]: distance=0.3449 left=['f08_03', 'f08_04', 'f09_00', 'f09_02', 'f09_01', 'f11_00', 'f11_02', 'f11_01'] right=['f10_00', 'f10_01', 'f10_03', 'f10_02', 'f10_04', 'f10_05']
+merge[083]: distance=0.3587 left=['f17_00', 'f17_04', 'f17_01', 'f17_02', 'f17_03', 'f18_00', 'f18_01', 'f18_02'] right=['f19_00']
+merge_stop: best_distance=0.4320 threshold=0.42
+cluster_result: entity_01 count=29 rows=[0, 1, 2, 12, 13, 15] frames=['f00_00', 'f00_01', 'f00_02', 'f00_03', 'f00_04', 'f01_00', 'f01_01', 'f01_02', 'f01_03', 'f01_04', 'f01_05', 'f01_06', 'f01_07', 'f01_08', 'f02_00', 'f02_01', 'f02_02', 'f02_03', 'f02_04', 'f12_00', 'f12_01', 'f12_02', 'f12_03', 'f12_04', 'f12_05', 'f13_00', 'f13_01', 'f13_02', 'f15_03']
+cluster_result: entity_02 count=23 rows=[2, 3, 4, 5, 6, 15, 16, 19] frames=['f02_05', 'f02_06', 'f03_00', 'f03_01', 'f03_02', 'f04_00', 'f04_01', 'f04_02', 'f04_03', 'f04_04', 'f04_05', 'f05_00', 'f06_00', 'f06_01', 'f06_02', 'f06_03', 'f06_04', 'f06_05', 'f15_00', 'f15_01', 'f15_02', 'f16_00', 'f19_01']
+cluster_result: entity_03 count=11 rows=[2, 7, 8, 9] frames=['f02_07', 'f07_00', 'f07_01', 'f07_02', 'f08_00', 'f08_01', 'f08_02', 'f09_03', 'f09_04', 'f09_05', 'f09_06']
+cluster_result: entity_04 count=14 rows=[8, 9, 10, 11] frames=['f08_03', 'f08_04', 'f09_00', 'f09_01', 'f09_02', 'f10_00', 'f10_01', 'f10_02', 'f10_03', 'f10_04', 'f10_05', 'f11_00', 'f11_01', 'f11_02']
+cluster_result: entity_05 count=3 rows=[13, 14, 15] frames=['f13_03', 'f14_00', 'f15_04']
+cluster_result: entity_06 count=1 rows=[16] frames=['f16_01']
+cluster_result: entity_07 count=9 rows=[17, 18, 19] frames=['f17_00', 'f17_01', 'f17_02', 'f17_03', 'f17_04', 'f18_00', 'f18_01', 'f18_02', 'f19_00']
+cluster_result: entity_08 count=2 rows=[20, 21] frames=['f20_00', 'f21_00']
+cluster_result: entity_09 count=1 rows=[20] frames=['f20_01']
+
+## Entity Description
+median_frame_area: 2560.00
+entity: id=entity_01 type=character frame_count=29 rows=[0, 1, 2, 12, 13, 15] avg_area=2416.28 avg_h=42.00
+entity: id=entity_02 type=character frame_count=23 rows=[2, 3, 4, 5, 6, 15, 16, 19] avg_area=5496.65 avg_h=63.52
+entity: id=entity_03 type=character frame_count=11 rows=[2, 7, 8, 9] avg_area=5154.45 avg_h=60.55
+entity: id=entity_04 type=character frame_count=14 rows=[8, 9, 10, 11] avg_area=4103.93 avg_h=56.93
+entity: id=entity_05 type=character frame_count=3 rows=[13, 14, 15] avg_area=3765.00 avg_h=27.67
+entity: id=entity_06 type=effect frame_count=1 rows=[16] avg_area=609.00 avg_h=21.00
+entity: id=entity_07 type=character frame_count=9 rows=[17, 18, 19] avg_area=6200.78 avg_h=57.56
+entity: id=entity_08 type=portrait frame_count=2 rows=[20, 21] avg_area=73469.50 avg_h=132.00
+entity: id=entity_09 type=effect frame_count=1 rows=[20] avg_area=700.00 avg_h=25.00
+
+## Packaging
+package_entity: id=entity_01 type=character frames=29 frame_size=122x68
+animation: entity=entity_01 row=0 name=idle motion=idle frames=['f00_00', 'f00_01', 'f00_02', 'f00_03', 'f00_04'] fps=7 loop=True confidence=0.62 widths=[85, 50, 75, 50, 42] heights=[60, 43, 47, 43, 47]
+animation: entity=entity_01 row=1 name=punch motion=punch frames=['f01_00', 'f01_01', 'f01_02', 'f01_03', 'f01_04', 'f01_05', 'f01_06', 'f01_07', 'f01_08'] fps=12 loop=False confidence=0.50 widths=[44, 104, 39, 28, 5, 30, 28, 28, 35] heights=[33, 46, 46, 42, 6, 36, 42, 50, 49]
+animation: entity=entity_01 row=2 name=knockdown motion=knockdown frames=['f02_00', 'f02_01', 'f02_02', 'f02_03', 'f02_04'] fps=8 loop=False confidence=0.68 widths=[95, 84, 39, 41, 45] heights=[33, 58, 36, 28, 56]
+animation: entity=entity_01 row=12 name=knockdown_2 motion=knockdown frames=['f12_00', 'f12_01', 'f12_02', 'f12_03', 'f12_04', 'f12_05'] fps=8 loop=False confidence=0.68 widths=[54, 52, 44, 43, 114, 77] heights=[32, 41, 41, 40, 51, 42]
+animation: entity=entity_01 row=13 name=getup motion=getup frames=['f13_00', 'f13_01', 'f13_02'] fps=9 loop=False confidence=0.50 widths=[76, 46, 53] heights=[55, 44, 37]
+animation: entity=entity_01 row=15 name=idle_2 motion=idle frames=['f15_03'] fps=6 loop=True confidence=0.60 widths=[85] heights=[34]
+package_entity: id=entity_02 type=character frames=23 frame_size=167x208
+animation: entity=entity_02 row=2 name=idle motion=idle frames=['f02_05', 'f02_06'] fps=7 loop=True confidence=0.62 widths=[16, 16] heights=[52, 52]
+animation: entity=entity_02 row=3 name=punch motion=punch frames=['f03_00', 'f03_01', 'f03_02'] fps=12 loop=False confidence=0.50 widths=[131, 50, 44] heights=[106, 46, 49]
+animation: entity=entity_02 row=4 name=kick motion=kick frames=['f04_00', 'f04_01', 'f04_02', 'f04_03', 'f04_04', 'f04_05'] fps=12 loop=False confidence=0.50 widths=[44, 106, 76, 118, 43, 44] heights=[35, 47, 96, 58, 46, 33]
+animation: entity=entity_02 row=5 name=idle_2 motion=idle frames=['f05_00'] fps=6 loop=True confidence=0.60 widths=[8] heights=[4]
+animation: entity=entity_02 row=6 name=walk motion=walk frames=['f06_00', 'f06_01', 'f06_02', 'f06_03', 'f06_04', 'f06_05'] fps=10 loop=True confidence=0.58 widths=[32, 40, 36, 29, 105, 119] heights=[52, 52, 50, 46, 49, 53]
+animation: entity=entity_02 row=15 name=victory motion=victory frames=['f15_00', 'f15_01', 'f15_02'] fps=9 loop=True confidence=0.50 widths=[159, 111, 104] heights=[199, 200, 50]
+animation: entity=entity_02 row=16 name=idle_3 motion=idle frames=['f16_00'] fps=6 loop=True confidence=0.60 widths=[88] heights=[37]
+animation: entity=entity_02 row=19 name=idle_4 motion=idle frames=['f19_01'] fps=6 loop=True confidence=0.60 widths=[34] heights=[49]
+package_entity: id=entity_03 type=character frames=11 frame_size=142x114
+animation: entity=entity_03 row=2 name=idle motion=idle frames=['f02_07'] fps=6 loop=True confidence=0.60 widths=[36] heights=[53]
+animation: entity=entity_03 row=7 name=punch motion=punch frames=['f07_00', 'f07_01', 'f07_02'] fps=12 loop=False confidence=0.50 widths=[134, 50, 44] heights=[106, 48, 51]
+animation: entity=entity_03 row=8 name=kick motion=kick frames=['f08_00', 'f08_01', 'f08_02'] fps=12 loop=False confidence=0.50 widths=[44, 106, 80] heights=[37, 47, 99]
+animation: entity=entity_03 row=9 name=knockdown motion=knockdown frames=['f09_03', 'f09_04', 'f09_05', 'f09_06'] fps=8 loop=False confidence=0.68 widths=[79, 105, 87, 122] heights=[73, 49, 59, 44]
+package_entity: id=entity_04 type=character frames=14 frame_size=150x92
+animation: entity=entity_04 row=8 name=down motion=down frames=['f08_03', 'f08_04'] fps=8 loop=True confidence=0.68 widths=[122, 89] heights=[55, 47]
+animation: entity=entity_04 row=9 name=jump motion=jump frames=['f09_00', 'f09_01', 'f09_02'] fps=10 loop=False confidence=0.52 widths=[30, 39, 104] heights=[78, 84, 80]
+animation: entity=entity_04 row=10 name=walk motion=walk frames=['f10_00', 'f10_01', 'f10_02', 'f10_03', 'f10_04', 'f10_05'] fps=10 loop=True confidence=0.58 widths=[31, 64, 35, 33, 68, 78] heights=[38, 40, 39, 40, 41, 28]
+animation: entity=entity_04 row=11 name=hit motion=hit frames=['f11_00', 'f11_01', 'f11_02'] fps=9 loop=False confidence=0.50 widths=[35, 100, 142] heights=[73, 76, 78]
+package_entity: id=entity_05 type=character frames=3 frame_size=161x40
+animation: entity=entity_05 row=13 name=idle motion=idle frames=['f13_03'] fps=6 loop=True confidence=0.60 widths=[138] heights=[32]
+animation: entity=entity_05 row=14 name=idle_2 motion=idle frames=['f14_00'] fps=6 loop=True confidence=0.60 widths=[109] heights=[21]
+animation: entity=entity_05 row=15 name=idle_3 motion=idle frames=['f15_04'] fps=6 loop=True confidence=0.60 widths=[153] heights=[30]
+package_entity: id=entity_06 type=effect frames=1 frame_size=37x29
+animation: entity=entity_06 row=16 name=special motion=special frames=['f16_01'] fps=12 loop=False confidence=0.55 widths=[29] heights=[21]
+package_entity: id=entity_07 type=character frames=9 frame_size=142x139
+animation: entity=entity_07 row=17 name=knockdown motion=knockdown frames=['f17_00', 'f17_01', 'f17_02', 'f17_03', 'f17_04'] fps=8 loop=False confidence=0.68 widths=[81, 102, 96, 102, 117] heights=[52, 47, 41, 48, 59]
+animation: entity=entity_07 row=18 name=knockdown_2 motion=knockdown frames=['f18_00', 'f18_01', 'f18_02'] fps=8 loop=False confidence=0.68 widths=[106, 90, 94] heights=[44, 44, 52]
+animation: entity=entity_07 row=19 name=idle motion=idle frames=['f19_00'] fps=6 loop=True confidence=0.60 widths=[134] heights=[131]
+package_entity: id=entity_08 type=portrait frames=2 frame_size=632x235
+animation: entity=entity_08 row=20 name=idle motion=idle frames=['f20_00'] fps=1 loop=True confidence=0.50 widths=[143] heights=[37]
+animation: entity=entity_08 row=21 name=idle_2 motion=idle frames=['f21_00'] fps=1 loop=True confidence=0.50 widths=[624] heights=[227]
+package_entity: id=entity_09 type=effect frames=1 frame_size=36x33
+animation: entity=entity_09 row=20 name=special motion=special frames=['f20_01'] fps=12 loop=False confidence=0.55 widths=[28] heights=[25]
+
+## Warnings
+Wide frame could not be split at x=0, y=988, w=624, h=227
+
+## Output
+frame_count: 93
+entity_count: 9
+preview_html: /Volumes/mac 1/github/sprite2asset-maker/output/ghouls-local/preview.html
